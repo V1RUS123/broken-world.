@@ -133,12 +133,68 @@
 
       <section id="gameScreen" class="screen">
         <h2 id="gameCountryName">ГОСУДАРСТВО</h2>
-        <div class="panel">
-          <p>Столица: <span id="gameCapital">—</span></p>
-          <p>Население: 1 000 000</p>
-          <p>Казна: 10 000 Shard</p>
-          <p>День: 1</p>
-        </div>
+        
+<div class="panel">
+  <p>Столица: <span id="gameCapital">—</span></p>
+  <p>День: <span id="gameDay">1</span></p>
+</div>
+
+<div class="panel economy-panel">
+  <h3>ЭКОНОМИКА ГОСУДАРСТВА</h3>
+
+  <p>Казна: <span id="treasury">10 000</span> Shard</p>
+  <p>Население: <span id="population">1 000 000</span></p>
+  <p>Доход за день: <span id="income">0</span></p>
+  <p>Расходы за день: <span id="expenses">0</span></p>
+  <p>Налоги: <span id="taxRate">15</span>%</p>
+  <p>Инфляция: <span id="inflation">2</span>%</p>
+
+  <h4>РЕСУРСЫ</h4>
+  <div id="resourceList"></div>
+
+  <h4>УПРАВЛЕНИЕ НАЛОГАМИ</h4>
+  <input id="taxSlider" type="range" min="0" max="50" value="15">
+  <p>Налоговая ставка: <span id="taxValue">15</span>%</p>
+
+  <button id="nextDayBtn" class="primary-btn">
+    СЛЕДУЮЩИЙ ДЕНЬ
+  </button>
+
+  <button id="buildFarmBtn" class="secondary-btn">
+    ПОСТРОИТЬ ФЕРМУ (500 Shard)
+  </button>
+</div>
+<div class="panel">
+  <p>Столица: <span id="gameCapital">—</span></p>
+  <p>День: <span id="gameDay">1</span></p>
+</div>
+
+<div class="panel economy-panel">
+  <h3>ЭКОНОМИКА ГОСУДАРСТВА</h3>
+
+  <p>Казна: <span id="treasury">10 000</span> Shard</p>
+  <p>Население: <span id="population">1 000 000</span></p>
+  <p>Доход за день: <span id="income">0</span></p>
+  <p>Расходы за день: <span id="expenses">0</span></p>
+  <p>Налоги: <span id="taxRate">15</span>%</p>
+  <p>Инфляция: <span id="inflation">2</span>%</p>
+
+  <h4>РЕСУРСЫ</h4>
+  <div id="resourceList"></div>
+
+  <h4>УПРАВЛЕНИЕ НАЛОГАМИ</h4>
+  <input id="taxSlider" type="range" min="0" max="50" value="15">
+  <p>Налоговая ставка: <span id="taxValue">15</span>%</p>
+
+  <button id="nextDayBtn" class="primary-btn">
+    СЛЕДУЮЩИЙ ДЕНЬ
+  </button>
+
+  <button id="buildFarmBtn" class="secondary-btn">
+    ПОСТРОИТЬ ФЕРМУ (500 Shard)
+  </button>
+</div>
+
         <div id="gameMap" class="game-map">
           КАРТА МИРА
         </div>
